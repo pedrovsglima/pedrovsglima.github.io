@@ -1,84 +1,124 @@
-- title: General Information
+- title: #General Information
   type: map
   contents:
     - name: Full Name
       value: Pedro Vitor Soares Gomes de Lima
     - name: Email
-      value: pedro.vitorlima@ufpe.br
-    - name: Languages
-      value: Portuguese, English, French
+      value: pedro.v.lima@inesctec.pt
 
 - title: Education
   type: time_table
   contents:
+    - title: PhD in Electrical and Computer Engineering
+      institution: Faculty of Engineering, University of Porto, Porto, Portugal
+      year: 2024 - Present
+      # maindescription: "TBD"
+
     - title: MSc in Biomedical Engineering
       institution: Federal University of Pernambuco, Recife, Brazil
       year: 2023
-      maindescription: "Thesis title: Clinical decision support system for the diagnosis of skin cancer and Hansen's disease using digital image analysis and deep neural networks."
+      # maindescription: "Thesis title: Clinical decision support system for the diagnosis of skin cancer and Hansen's disease using digital image analysis and deep neural networks."
 
     - title: BSc in Control and Automation Engineering
       institution: Federal University of Pernambuco, Recife, Brazil
       year: 2020
       description:
-        - "Undergraduate thesis title: Building a MATLAB application for repetitive controller projects."
-        - "Activities and societies: Robotics Team (Team Leader), Student Tutor (Control Systems Engineering), AeroDesign Team (Member)."
+        # - "Undergraduate thesis title: Building a MATLAB application for repetitive controller projects."
+        # - "Activities and societies: Robotics Team (Team Leader), Student Tutor (Control Systems Engineering), AeroDesign Team (Member)."
 
-    - title: Electrical and Automation Engineering
+    - title: BSc in Electrical and Automation Engineering
       institution: National Polytechnic Institute of Toulouse, Toulouse, France
       year: 2018 - 2019
-      maindescription: Spent a full academic year as a Visiting Undergraduate Student.
+      # maindescription: Spent a full academic year as a Visiting Undergraduate Student.
+      maindescription: Visiting Student.
 
-- title: Awards and Achievements
+- title: Research Experience
   type: time_table
   contents:
-    - year: 2018
-      maindescription: "Study abroad scholarship awarded to outstanding undergraduate students through the BRAFITEC (Brasil France Ingénieur Technologie) program. <b>€10,900</b>. Funding agency: CAPES."
-    - year: 2017
-      maindescription: "Development of academic teaching, research, and extension activities in state public schools through the Institutional Research, Education and Extension Program (PIPEX). <b>€750</b>. Funding agency: PROEXC/UFPE."
+    - title: Doctoral Researcher
+      institution: INESC TEC, Porto, Portugal
+      year: 2024 - Present
+      maindescription: Computer vision, explainable artificial intelligence, and machine learning for medical applications.
+
+    - title: Graduate Student
+      institution: Federal University of Pernambuco, Recife, Brazil
+      year: 2021 - 2023
+      maindescription: Computer vision and machine learning for medical applications.
 
 - title: Work Experience
   type: time_table
   contents:
-    - title: Data Integration Analyst
+    - title: Data Engineer
       institution: Weduu Soluções em Data Analytics, São Paulo, Brazil
-      year: 2023 - current
-      maindescription: Develop, review, and maintain data pipelines, serving companies in both the consumer goods and distribution sectors.
+      year: 2023 - 2024
+      maindescription: Data integration and automation for retail companies.
+      # description: 
+      #   - Developed, tested, and maintained data integration flows to automate order entry for retail companies.
+      #   - Ensured compliance with data governance policies, improved data quality, and documented processes.
+      #   - "Skills: Python, SQL, Shell Scripting, Cloud Computing, Pentaho, Apache Airflow."
 
     - title: Data Engineer
       institution: beAnalytic Business Intelligence, Natal, Brazil
       year: 2022 - 2023
-      maindescription: Consulting and outsourcing BI and data engineering services, serving companies from 15+ segments.
+      maindescription: Consulting and outsourcing BI and data engineering services for companies from 15+ segments.
+      # description:
+      #   - Provided consulting and outsourcing BI and data engineering services, serving companies from 15+ segments.
+      #   - Developed, tested, and maintained data pipeline architectures to unify information from different source systems.
+      #   - Collaborated with business intelligence analysts on developing reporting, dashboards, and other BI solutions.
+      #   - "Skills: Python, SQL, Apache Airflow, Cloud Computing, CI/CD."
 
-    - title: Clinical Engineering Analyst
-      institution: EHC Engenharia Clínica, Fortaleza, Brazil
-      year: 2021 - 2021
-      maindescription: Maintenance management of a clinical laboratory with 20+ branches and 500+ biomedical equipment.
+    # - title: Clinical Engineering Analyst
+    #   institution: EHC Engenharia Clínica, Fortaleza, Brazil
+    #   year: 2021 - 2021
+    #   maindescription: Maintenance management of a clinical laboratory with 20+ branches and 500+ biomedical equipment.
 
-    - title: Engineering Assistant
-      institution: Comau do Brasil Facilities, Goiana, Brazil
-      year: 2019 - 2021
-      maindescription: Energy management in an automotive industry (Jeep Assembly Plant).
+    # - title: Engineering Assistant
+    #   institution: Comau do Brasil Facilities, Goiana, Brazil
+    #   year: 2019 - 2021
+    #   maindescription: Energy management in an automotive industry (Jeep Assembly Plant).
 
-- title: Open Source Projects
+- title: Skills
+  type: map
+  contents:
+    - name: Programming
+      value: Python, C, Shell Scripting, SQL, MATLAB
+    - name: Technologies
+      value: Git, Docker, Cloud Computing
+    - name: Languages
+      value: Portuguese (Native), English (Professional), French (Professional)
+    - name: Interpersonal
+      value: Teamwork, Adaptability, Active listening
+
+- title: Awards and Achievements
   type: time_table
   contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
+    - year: 2024
+      maindescription: "Scholarship awarded through a national annual call supporting doctoral research. Funding agency: FCT, Portugal."
+    - year: 2018
+      maindescription: "Study abroad scholarship awarded to undergraduate students through the BRAFITEC (Brasil France Ingénieur Technologie) program. Funding agency: CAPES, Brazil."
+    # - year: 2017
+    #   maindescription: "Development of academic teaching, research, and extension activities in state public schools through the Institutional Research, Education and Extension Program (PIPEX). <b>€750</b>. Funding agency: PROEXC/UFPE."
 
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
+# - title: Open Source Projects
+#   type: time_table
+#   contents:
+#     - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
+#       year: 2015-now
+#       description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
 
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+# - title: Academic Interests
+#   type: nested_list
+#   contents:
+#     - title: Topic 1.
+#       items:
+#         - Description 1.
+#         - Description 2.
+#     - title: Topic 2.
+#       items:
+#         - Description 1.
+#         - Description 2.
+
+# - title: Other Interests
+#   type: list
+#   contents:
+#     - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.

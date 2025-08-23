@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /education-and-work/
-title: education & work experience
+permalink: /education/
+title: Education
 # description: Materials for courses you taught. Replace this text with your description.
 nav: true
 nav_order: 2
@@ -11,12 +11,12 @@ nav_order: 2
 <tr>
 <td>
 
-<h4 style="display: block; font-size: 1.2em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">
+<!-- <h4 style="display: block; font-size: 1.2em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">
 education
-</h4>
+</h4> -->
 
 <h3> <strong>
-    <span style="font-size: 0.8em; margin-bottom: 0.2em;">PhD in Electrical and Computer Engineering
+    <span style="font-size: 0.8em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">PhD in Electrical and Computer Engineering
     <span style="font-size: 0.75em; color: #999;">(2024 - Present)</span>
     </span></strong>
 </h3>
@@ -28,7 +28,7 @@ I am a 2024 FCT PhD Studentship holder and work within the <a href="https://vcmi
 <br><br>
 
 <h3> <strong>
-    <span style="font-size: 0.8em; margin-bottom: 0.2em;">MSc in Biomedical Engineering
+    <span style="font-size: 0.8em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">MSc in Biomedical Engineering
     <span style="font-size: 0.75em; color: #999;">(2023)</span>
     </span></strong>
 </h3>
@@ -44,7 +44,7 @@ I am a 2024 FCT PhD Studentship holder and work within the <a href="https://vcmi
 </ul>
 
 <h3> <strong>
-    <span style="font-size: 0.8em; margin-bottom: 0.2em;">BSc in Control and Automation Engineering
+    <span style="font-size: 0.8em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">BSc in Control and Automation Engineering
     <span style="font-size: 0.75em; color: #999;">(2020)</span>
     </span></strong>
 </h3>
@@ -68,7 +68,7 @@ I am a 2024 FCT PhD Studentship holder and work within the <a href="https://vcmi
 
 </ul>
 
-<br><br>
+<!-- <br><br>
 
 <h4 style="display: block; font-size: 1.2em; margin-bottom: 0.5em; border-bottom: 2px solid; padding-bottom: 0.2em; font-weight: bold;">
   selected work experience
@@ -85,14 +85,14 @@ Institute for Systems and Computer Engineering, Technology and Science (INESC TE
 
 <ul>
 <li>Areas of interest: computer vision, explainable artificial intelligence, and machine learning for medical applications.
-</li>
+</li> -->
 <!-- <li style="margin-bottom: 6px;">Areas of interest: computer vision, explainable AI, and machine learning applied to healthcare
 </li> -->
 
 <!-- <li>Skills: Python, Deep Learning, Computer Vision.
 </li> -->
 
-</ul>
+<!-- </ul>
 
 <h3> <strong>
     <span style="font-size: 0.8em; margin-bottom: 0.2em;">Data Engineer
@@ -113,9 +113,9 @@ Weduu Soluções em Data Analytics <br><br>
 <li>Skills: Python, SQL, Shell Scripting, Cloud Computing, Pentaho, Apache Airflow.
 </li>
 
-</ul>
+</ul> -->
 
-<h3> <strong>
+<!-- <h3> <strong>
     <span style="font-size: 0.8em; margin-bottom: 0.2em;">Data Engineer
     <span style="font-size: 0.75em; color: #999;">(Jul 2022 - Jun 2023)</span>
     </span></strong>
@@ -137,7 +137,7 @@ beAnalytic Business Intelligence <br><br>
 <li>Skills: Python, SQL, Apache Airflow, Cloud Computing, CI/CD.
 </li>
 
-</ul>
+</ul> -->
 
 </td>
 

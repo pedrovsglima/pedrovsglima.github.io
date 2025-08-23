@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: INESC TEC and University of Porto<br>Porto, Portugal
 
