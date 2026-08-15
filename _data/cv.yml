@@ -92,6 +92,8 @@
 - title: Awards and Achievements
   type: time_table
   contents:
+    - year: 2026
+      maindescription: "Best Paper Award at the 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2026), in Toronto, Canada."
     - year: 2025 - 2028
       maindescription: "Scholarship awarded through a national annual call supporting doctoral research. Funding agency: FCT, Portugal."
     - year: 2018 - 2019

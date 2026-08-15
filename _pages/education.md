@@ -24,7 +24,7 @@ education
 <strong>Title:</strong> TBD <br>
 <strong>Supervisors:</strong> Hélder P. Oliveira (<a href="https://orcid.org/0000-0002-6193-8540" target="_blank">ORCID</a>, <a href="https://www.inescporto.pt/~hfpo" target="_blank">Personal Webpage</a>) and Jaime S. Cardoso (<a href="https://orcid.org/0000-0002-3760-2473" target="_blank">ORCID</a>, <a href="http://www.fe.up.pt/~jsc/" target="_blank">Personal Webpage</a>) <br><br>
 
-I am a 2024 FCT PhD Studentship holder and work within the <a href="https://vcmi.inesctec.pt/" target="_blank">Visual Computing and Machine Intelligence (VCMI) research group</a> at the Institute for Systems and Computer Engineering, Technology and Science (<a href="https://www.inesctec.pt/en" target="_blank">INESC TEC</a>).
+I am a 2024 <a href="https://doi.org/10.54499/2024.00659.BD" target="_blank">FCT PhD Studentship holder</a> and work within the <a href="https://vcmi.inesctec.pt/" target="_blank">Visual Computing and Machine Intelligence (VCMI) research group</a> at the Institute for Systems and Computer Engineering, Technology and Science (<a href="https://www.inesctec.pt/en" target="_blank">INESC TEC</a>).
 <br><br>
 
 <h3> <strong>
