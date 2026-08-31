@@ -93,9 +93,9 @@
   type: time_table
   contents:
     - year: 2026
-      maindescription: "Best Paper Award at the 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2026), in Toronto, Canada."
+      maindescription: "<a href='https://embc.embs.org/2026/best-paper-award/'>Best Paper Award</a> at the 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2026), in Toronto, Canada."
     - year: 2025 - 2028
-      maindescription: "Scholarship awarded through a national annual call supporting doctoral research. Funding agency: FCT, Portugal."
+      maindescription: "<a href='https://doi.org/10.54499/2024.00659.BD' target='_blank'>Scholarship</a> awarded through a national annual call supporting doctoral research. Funding agency: FCT, Portugal."
     - year: 2018 - 2019
       maindescription: "Study abroad scholarship awarded to undergraduate students through the BRAFITEC (Brasil France Ingénieur Technologie) program. Funding agency: CAPES, Brazil."
     # - year: 2017
