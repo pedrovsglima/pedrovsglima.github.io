@@ -1,8 +1,8 @@
 - title: #General Information
   type: map
   contents:
-    - name: Full Name
-      value: Pedro Vitor Soares Gomes de Lima
+    - name: Name
+      value: Pedro Vitor Lima
     - name: Email
       value: pedro.v.lima@inesctec.pt
 
@@ -93,7 +93,7 @@
   type: time_table
   contents:
     - year: 2026
-      maindescription: "<a href='https://embc.embs.org/2026/best-paper-award/'>Best Paper Award</a> at the 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2026), in Toronto, Canada."
+      maindescription: "<a href='https://embc.embs.org/2026/best-paper-award/'>Best Paper Award</a> (Top 1%) at the 48th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2026), in Toronto, Canada."
     - year: 2025 - 2028
       maindescription: "<a href='https://doi.org/10.54499/2024.00659.BD' target='_blank'>Scholarship</a> awarded through a national annual call supporting doctoral research. Funding agency: FCT, Portugal."
     - year: 2018 - 2019
