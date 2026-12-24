@@ -1,4 +1,4 @@
-FROM ruby:3.2
+FROM ruby:latest
 ENV DEBIAN_FRONTEND noninteractive
 
 Label MAINTAINER Amir Pourmand
